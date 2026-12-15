@@ -1,0 +1,9 @@
+#ignore claude files
+.claude/
+
+#ignore local preview server (make-images.ps1 stays tracked: it holds the crop settings)
+serve.ps1
+
+#ignore original full-resolution scans (the site uses img/thumbs and img/large)
+img/*.jpg
+img/*.png
