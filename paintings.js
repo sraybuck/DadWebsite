@@ -1,177 +1,158 @@
 window.PAINTINGS = [
     {
-        "file":  "Asst Flowers.jpg",
-        "title":  "Asst Flowers",
+        "file":  "Assorted Flowers.jpg",
+        "title":  "Assorted Flowers",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  822
     },
     {
-        "file":  "Asst Leaves.jpg",
-        "title":  "Asst Leaves",
+        "file":  "Assorted Leaves.jpg",
+        "title":  "Assorted Leaves",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  803
     },
     {
         "file":  "beach with boat.jpg",
         "title":  "beach with boat",
-        "w":  941,
-        "h":  600,
-        "whole":  false
+        "w":  965,
+        "h":  600
     },
     {
         "file":  "Beach.jpg",
         "title":  "Beach",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  848,
+        "h":  600
     },
     {
         "file":  "Bird on Fence.jpg",
         "title":  "Bird on Fence",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  755,
+        "h":  600
     },
     {
         "file":  "Boardwalk.jpg",
         "title":  "Boardwalk",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  808
     },
     {
         "file":  "Bunny.jpg",
         "title":  "Bunny",
-        "w":  802,
-        "h":  600,
-        "whole":  true
+        "w":  756,
+        "h":  600
     },
     {
         "file":  "Cardinal.jpg",
         "title":  "Cardinal",
         "w":  600,
-        "h":  843,
-        "whole":  false
+        "h":  843
     },
     {
         "file":  "Chick.jpg",
         "title":  "Chick",
-        "w":  628,
-        "h":  600,
-        "whole":  true
+        "w":  605,
+        "h":  600
     },
     {
         "file":  "Cornucopia.jpg",
         "title":  "Cornucopia",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  833,
+        "h":  600
     },
     {
         "file":  "Duck.jpg",
         "title":  "Duck",
         "w":  600,
-        "h":  841,
-        "whole":  true
+        "h":  830
     },
     {
         "file":  "Farmhouse.jpg",
         "title":  "Farmhouse",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  859
     },
     {
         "file":  "Fence in Woods.jpg",
         "title":  "Fence in Woods",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  834,
+        "h":  600
     },
     {
         "file":  "Geraniums2.jpg",
         "title":  "Geraniums2",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  760,
+        "h":  600
     },
     {
         "file":  "Geraniums3.jpg",
         "title":  "Geraniums3",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  783,
+        "h":  600
     },
     {
         "file":  "Globe.jpg",
         "title":  "Globe",
         "w":  600,
-        "h":  771,
-        "whole":  true
+        "h":  744
     },
     {
         "file":  "House on Prairie.jpg",
         "title":  "House on Prairie",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  837,
+        "h":  600
     },
     {
         "file":  "Koi Fish.jpg",
         "title":  "Koi Fish",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  837
     },
     {
         "file":  "Ornaments.jpg",
         "title":  "Ornaments",
         "w":  826,
-        "h":  600,
-        "whole":  false
+        "h":  600
     },
     {
         "file":  "Red Sail.jpg",
         "title":  "Red Sail",
         "w":  600,
-        "h":  826,
-        "whole":  false
+        "h":  831
     },
     {
-        "file":  "St A Bridge.jpg",
-        "title":  "St A Bridge",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "file":  "St Augustine Bridge.jpg",
+        "title":  "St Augustine Bridge",
+        "w":  840,
+        "h":  600
     },
     {
-        "file":  "St A Castillo.jpg",
-        "title":  "St A Castillo",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "file":  "St Augustine Castillo.jpg",
+        "title":  "St Augustine Castillo",
+        "w":  839,
+        "h":  600
     },
     {
         "file":  "Still Life.jpg",
         "title":  "Still Life",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "w":  811,
+        "h":  600
     },
     {
         "file":  "treecard.jpg",
         "title":  "treecard",
         "w":  788,
-        "h":  600,
-        "whole":  false
+        "h":  600
     },
     {
-        "file":  "Xmas trees.jpg",
-        "title":  "Xmas trees",
-        "w":  826,
-        "h":  600,
-        "whole":  false
+        "file":  "Xmas Tree.jpg",
+        "title":  "Xmas Tree",
+        "w":  600,
+        "h":  751
+    },
+    {
+        "file":  "Xmas Branches.jpg",
+        "title":  "Xmas Branches",
+        "w":  600,
+        "h":  678
     }
 ];

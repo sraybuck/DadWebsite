@@ -37,26 +37,28 @@
   main { max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
   /* Rows of equal height: each painting's width follows its true proportions (--r = width / height) */
   .grid {
-    --row: 260px;  /* minimum row height; rows stretch to fill the page width */
+    --row: 215px;  /* minimum row height; rows stretch to fill the page width */
+    --frame: 20px;  /* thickness of the black picture frame */
     display: flex; flex-wrap: wrap; gap: 44px 28px;
     list-style: none; margin: 0; padding: 0;
   }
-  .grid li { flex: var(--r) 1 calc(var(--r) * var(--row)); min-width: 0; }
+  .grid li { flex: var(--r) 1 calc(var(--r) * var(--row) + 2 * var(--frame)); min-width: 0; }
   .grid::after { content: ""; flex: 1000 1 0; }  /* stops the last row from over-stretching */
   .grid button {
     all: unset; cursor: zoom-in; display: block; width: 100%;
   }
   .grid button:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
-  .frame { aspect-ratio: var(--r); }
-  .frame img {
-    display: block; width: 100%; height: 100%;
-    background: #f4f2ee;
-    box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 6px 18px rgba(0,0,0,.06);
+  /* Black picture frame; content-box keeps the painting inside it at its true proportions */
+  .frame {
+    box-sizing: content-box; aspect-ratio: var(--r);
+    border: var(--frame) solid #111;
+    box-shadow: 0 2px 5px rgba(0,0,0,.25), 0 8px 20px rgba(0,0,0,.18);
     transition: transform .35s ease, box-shadow .35s ease;
   }
-  .grid button:hover .frame img {
+  .frame img { display: block; width: 100%; height: 100%; background: #f4f2ee; }
+  .grid button:hover .frame {
     transform: translateY(-3px);
-    box-shadow: 0 2px 6px rgba(0,0,0,.14), 0 14px 30px rgba(0,0,0,.10);
+    box-shadow: 0 3px 8px rgba(0,0,0,.28), 0 16px 32px rgba(0,0,0,.22);
   }
   .title {
     margin-top: 16px; text-align: center;
@@ -103,7 +105,7 @@
   @media (max-width: 640px) {
     header { padding: 40px 16px 28px; }
     main { padding: 0 16px 60px; }
-    .grid { --row: 150px; gap: 28px 16px; }
+    .grid { --row: 120px; --frame: 12px; gap: 28px 16px; }
     .grid::after { display: none; }
     .title { font-size: 1rem; margin-top: 10px; }
     .lightbox { padding: 56px 8px 16px; }
