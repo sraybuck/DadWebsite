@@ -63,13 +63,6 @@ window.PAINTINGS = [
         "whole":  true
     },
     {
-        "file":  "Coi Fish.jpg",
-        "title":  "Coi Fish",
-        "w":  600,
-        "h":  826,
-        "whole":  false
-    },
-    {
         "file":  "Cornucopia.jpg",
         "title":  "Cornucopia",
         "w":  826,
@@ -119,10 +112,17 @@ window.PAINTINGS = [
         "whole":  true
     },
     {
-        "file":  "House on Prarie.jpg",
-        "title":  "House on Prarie",
+        "file":  "House on Prairie.jpg",
+        "title":  "House on Prairie",
         "w":  826,
         "h":  600,
+        "whole":  false
+    },
+    {
+        "file":  "Koi Fish.jpg",
+        "title":  "Koi Fish",
+        "w":  600,
+        "h":  826,
         "whole":  false
     },
     {
