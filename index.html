@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Watercolors</title>
+<title>Uncle Scott Art</title>
 <meta name="description" content="A gallery of original watercolor paintings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,25 +35,25 @@
   header p { margin: 10px 0 0; color: var(--muted); font-size: .8rem; letter-spacing: .25em; text-transform: uppercase; }
 
   main { max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+  /* Rows of equal height: each painting's width follows its true proportions (--r = width / height) */
   .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 48px 36px;
+    --row: 260px;  /* minimum row height; rows stretch to fill the page width */
+    display: flex; flex-wrap: wrap; gap: 44px 28px;
     list-style: none; margin: 0; padding: 0;
   }
+  .grid li { flex: var(--r) 1 calc(var(--r) * var(--row)); min-width: 0; }
+  .grid::after { content: ""; flex: 1000 1 0; }  /* stops the last row from over-stretching */
   .grid button {
     all: unset; cursor: zoom-in; display: block; width: 100%;
   }
   .grid button:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
-  .frame { aspect-ratio: 1 / 1; }
+  .frame { aspect-ratio: var(--r); }
   .frame img {
     display: block; width: 100%; height: 100%;
-    object-fit: cover; object-position: center;  /* square crop; full image shows in the viewer */
     background: #f4f2ee;
     box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 6px 18px rgba(0,0,0,.06);
     transition: transform .35s ease, box-shadow .35s ease;
   }
-  .frame img.whole { object-fit: contain; background: #fff; padding: 6%; }
   .grid button:hover .frame img {
     transform: translateY(-3px);
     box-shadow: 0 2px 6px rgba(0,0,0,.14), 0 14px 30px rgba(0,0,0,.10);
@@ -103,7 +103,8 @@
   @media (max-width: 640px) {
     header { padding: 40px 16px 28px; }
     main { padding: 0 16px 60px; }
-    .grid { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+    .grid { --row: 150px; gap: 28px 16px; }
+    .grid::after { display: none; }
     .title { font-size: 1rem; margin-top: 10px; }
     .lightbox { padding: 56px 8px 16px; }
     .lightbox img { max-width: calc(100vw - 16px); max-height: calc(100vh - 150px); }
@@ -115,7 +116,7 @@
 
 <header>
   <!-- Change the name and subtitle here -->
-  <h1>Watercolors by Scott</h1>
+  <h1>Uncle Scott Art</h1>
   <p>Original Paintings</p>
 </header>
 
@@ -154,8 +155,9 @@
   const grid = document.getElementById('grid');
   paintings.forEach((p, i) => {
     const li = document.createElement('li');
+    li.style.setProperty('--r', p.w / p.h);
     li.innerHTML = `<button type="button" aria-label="View ${p.title}">
-        <div class="frame"><img class="${p.whole ? 'whole' : ''}" src="${path('thumbs', p.file)}" width="${p.w}" height="${p.h}" alt="${p.title}" loading="lazy" decoding="async"></div>
+        <div class="frame"><img src="${path('thumbs', p.file)}" width="${p.w}" height="${p.h}" alt="${p.title}" loading="lazy" decoding="async"></div>
         <div class="title">${p.title}</div>
       </button>`;
     li.querySelector('button').addEventListener('click', () => open(i));
